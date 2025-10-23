@@ -23,3 +23,4 @@ if __name__ == '__main__':
     number = ask_number()
     print_divisors(number)
     print("Done!")
+    
